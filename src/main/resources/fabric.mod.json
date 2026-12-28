@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "pugoffical",
+  "version": "3.0.0",
+  "name": "PUGOFFICAL Pay Animations",
+  "environment": "client",
+  "entrypoints": { "client": ["pugoffical.PugPay"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "fabric-api": "*", "java": ">=25" }
+}
